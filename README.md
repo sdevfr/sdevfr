@@ -1,111 +1,178 @@
-# 🌟 Salut, je suis @sdevfr
-### 💡 Développeur Full-Stack & Créateur d'expériences web innovantes
-
----
-
-## 🚀 Mes Projets Phares
-
-### 🏢 [Hostyria](https://web.hostprive.fr/) - Solutions d'Hébergement Premium
-*Infrastructure cloud sécurisée pour tous vos projets*
-
-- 🔒 **Sécurité maximale** : Protection avancée des données
-- 🚀 **Performance optimale** : Serveurs haute disponibilité
-- 💎 **Support premium** : Accompagnement personnalisé
-- 📈 **Évolutivité** : Solutions adaptées à votre croissance
-
----
-
-## 🎯 Expertise Technique
-
-### Frontend
-```javascript
-const frontend = {
-  frameworks: [ 'React', 'Next.js'],
-  styling: ['CSS3', 'Tailwind', 'SCSS'],
-  tools: ['Webpack', 'Vite', 'Electron']
-}
-```
-
-### Backend
-```javascript
-const backend = {
-  languages: ['Node.js', 'PHP', 'JavaScript'],
-  databases: ['MongoDB', 'MySQL', 'PostgreSQL'],
-  architecture: ['REST API', 'GraphQL', 'Microservices']
-}
-```
-
----
-
-## 🛠️ Stack Technologique
 
 <div align="center">
 
-### Languages & Frameworks
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+# SDEVFR
 
-### Runtime & Backend
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![EJS](https://img.shields.io/badge/EJS-B4CA65?style=for-the-badge&logo=ejs&logoColor=white)
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=650&lines=Full-Stack+Developer;Web+Applications+%26+Cloud+Solutions;Building+Modern+Digital+Experiences;Performance+%7C+Security+%7C+Innovation" alt="Full-Stack Developer" />
+</a>
 
-### Frameworks & Libraries
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Electron](https://img.shields.io/badge/Electron-47848F?style=for-the-badge&logo=electron&logoColor=white)
+<p>Développement d'applications web modernes, performantes et évolutives.</p>
+
+[![GitHub](https://img.shields.io/badge/GitHub-sdevfr-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sdevfr)
+[![Website](https://img.shields.io/badge/Website-Xevora-2563EB?style=flat-square&logo=googlechrome&logoColor=white)](https://xevora.fr)
+![Profile Views](https://komarev.com/ghpvc/?username=sdevfr&style=flat-square&color=2563EB)
 
 </div>
 
 ---
 
-## 📊 Statistiques & Activité GitHub
+## About Me
+
+Développeur Full-Stack passionné par la conception de solutions numériques modernes.
+
+Je développe des applications web en privilégiant la performance, la sécurité, la maintenabilité et l'expérience utilisateur.
+
+Mes principaux domaines d'expertise :
+
+- Développement Frontend et Backend
+- Conception d'API REST et GraphQL
+- Architecture et gestion de bases de données
+- Développement d'applications desktop
+- Optimisation et performance web
+- Infrastructures et solutions cloud
+
+---
+
+## Featured Project
+
 
 <div align="center">
 
-### 📈 Aperçu Global
-<img src="https://github-readme-stats.vercel.app/api?username=sdevfr&show_icons=true&theme=tokyonight&locale=fr&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&icon_color=58A6FF" alt="Statistiques GitHub" width="49%" />
-<img src="https://github-readme-streak-stats.herokuapp.com?user=sdevfr&theme=tokyonight_duo&hide_border=true&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF&locale=fr" alt="Streak GitHub" width="49%" />
+<a href="https://xevora.fr">
+  <img
+    src="https://media.discordapp.net/attachments/1556723372753428562/1557500516018294784/banner.png?backend=b2&amp;ex=6ac8afa3&amp;is=6ac75e23&amp;hm=02089f2cb229d14c25fb9a9b0cdb5413c8e3f58656c7e5d5923571a6f781e197&amp;format=webp&amp;quality=lossless"
+    alt="Xevora Banner"
+    width="100%"
+  />
+</a>
 
+</div>
 
+### XEVORA
 
-### 📝 Langages les Plus Utilisés
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdevfr&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Top Languages" width="60%" />
+**Digital Solutions & Cloud Infrastructure**
+
+Des solutions numériques modernes conçues pour répondre aux exigences de performance, de fiabilité et d'évolutivité.
+
+[![Visit Website](https://img.shields.io/badge/Visit_Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xevora.fr)
 
 </div>
 
 ---
 
-## 🎯 Objectifs & Vision
+## Technical Stack
 
-> *"Créer des technologies qui simplifient la complexité et inspirent l'innovation"*
+### Languages
 
-### 🌟 Ce qui me motive
-- **Innovation** : Repousser les limites du possible avec les technologies web
-- **Communauté** : Partager mes connaissances et collaborer avec d'autres développeurs
-- **Performance** : Créer des solutions rapides, efficaces et élégantes
-- **Accessibilité** : Rendre la technologie accessible à tous
+![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6)
+![PHP](https://img.shields.io/badge/PHP-181717?style=flat-square&logo=php&logoColor=777BB4)
+![HTML5](https://img.shields.io/badge/HTML5-181717?style=flat-square&logo=html5&logoColor=E34F26)
+![CSS3](https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css3&logoColor=1572B6)
+
+### Frontend Development
+
+![React](https://img.shields.io/badge/React-181717?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-181717?style=flat-square&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-181717?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Sass](https://img.shields.io/badge/Sass-181717?style=flat-square&logo=sass&logoColor=CC6699)
+![EJS](https://img.shields.io/badge/EJS-181717?style=flat-square&logo=ejs&logoColor=B4CA65)
+
+### Backend & Databases
+
+![Node.js](https://img.shields.io/badge/Node.js-181717?style=flat-square&logo=nodedotjs&logoColor=5FA04E)
+![MongoDB](https://img.shields.io/badge/MongoDB-181717?style=flat-square&logo=mongodb&logoColor=47A248)
+![MySQL](https://img.shields.io/badge/MySQL-181717?style=flat-square&logo=mysql&logoColor=4479A1)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-181717?style=flat-square&logo=postgresql&logoColor=4169E1)
+
+### Development Tools
+
+![Git](https://img.shields.io/badge/Git-181717?style=flat-square&logo=git&logoColor=F05032)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-181717?style=flat-square&logo=vite&logoColor=646CFF)
+![Webpack](https://img.shields.io/badge/Webpack-181717?style=flat-square&logo=webpack&logoColor=8DD6F9)
+![Electron](https://img.shields.io/badge/Electron-181717?style=flat-square&logo=electron&logoColor=9FEAF9)
 
 ---
 
-## 📞 Restons en Contact
+
+
+<!-- GitHub Analytics -->
+
+<h2>GitHub Overview</h2>
+
+<p>
+  Aperçu de mon activité de développement, de mes contributions
+  et des technologies utilisées dans mes projets.
+</p>
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sdevfr)
+  <a href="https://github.com/sdevfr">
+    <img
+      src="https://github-readme-stats.vercel.app/api?username=sdevfr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&icon_color=58A6FF&ring_color=58A6FF&rank_icon=github"
+      height="165"
+      alt="GitHub Overview"
+    />
+  </a>
 
----
-
-### 💡 *"Le code est de la poésie en mouvement"*
-
-*Transformons ensemble vos idées en réalité digitale !*
+  <a href="https://github.com/sdevfr?tab=repositories">
+    <img
+      src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdevfr&layout=compact&hide_border=true&bg_color=0D1117&title_color=E6EDF3&text_color=8B949E&langs_count=6"
+      height="165"
+      alt="Programming Languages"
+    />
+  </a>
 
 </div>
 
----
+<br>
 
 <div align="center">
-<img src="https://komarev.com/ghpvc/?username=sdevfr&color=blueviolet&style=for-the-badge&label=VISITEURS" alt="Compteur de visiteurs" />
+
+  <a href="https://github.com/sdevfr?tab=overview">
+    <img
+      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sdevfr&theme=github_dark"
+      width="95%"
+      alt="GitHub Contribution Overview"
+    />
+  </a>
+
+</div>
+
+
+
+---
+
+## Development Philosophy
+
+> Building reliable, scalable and efficient digital solutions.
+
+Mon approche du développement repose sur quatre principes fondamentaux :
+
+| Principle | Description |
+|:---|:---|
+| Performance | Optimisation et efficacité des applications |
+| Security | Protection des systèmes et des données |
+| Scalability | Architectures adaptées à la croissance |
+| Clean Code | Code lisible, structuré et maintenable |
+
+---
+
+## Contact & Collaboration
+
+<div align="center">
+
+Ouvert aux collaborations, aux échanges techniques et aux nouveaux projets.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sdevfr)
+[![Xevora](https://img.shields.io/badge/Xevora-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xevora.fr)
+
+---
+
+**SDEVFR — Full-Stack Developer**
+
+*Building modern digital experiences.*
+
 </div>

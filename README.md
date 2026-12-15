@@ -2,15 +2,13 @@
 
 # Rosea
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3200&pause=1000&color=F472B6&center=true&vCenter=true&width=680&lines=D%C3%A9veloppeuse+Full-Stack;Apps+web+%26+solutions+cloud;Design+%C2%B7+Performance+%C2%B7+S%C3%A9curit%C3%A9;Je+construis+des+exp%C3%A9riences+modernes" alt="Développeuse Full-Stack" />
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=900&color=F472B6&center=true&vCenter=true&width=700&lines=D%C3%A9veloppeuse+Full-Stack;Apps+web+%26+cloud;Design+%C2%B7+Perf+%C2%B7+S%C3%A9curit%C3%A9;Je+construis+des+exp%C3%A9riences+modernes" alt="Développeuse Full-Stack" />
 
-<p>Je conçois des applications web élégantes, rapides et pensées pour durer.</p>
+<p><em>Applications web élégantes, rapides et pensées pour durer.</em></p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-sdevfr-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/sdevfr)
-[![Website](https://img.shields.io/badge/Website-Xevora-DB2777?style=flat-square&logo=googlechrome&logoColor=white)](https://xevora.fr)
-![Profile Views](https://komarev.com/ghpvc/?username=sdevfr&style=flat-square&color=DB2777)
+[![GitHub](https://img.shields.io/badge/GitHub-sdevfr-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sdevfr)
+[![Xevora](https://img.shields.io/badge/Xevora-DB2777?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xevora.fr)
+![Views](https://komarev.com/ghpvc/?username=sdevfr&style=for-the-badge&color=DB2777)
 
 </div>
 
@@ -18,18 +16,16 @@
 
 ## À propos
 
-Développeuse Full-Stack, je transforme des idées en produits numériques clairs et solides.
-
-Mon focus : une UX soignée, un code maintenable, et des architectures prêtes à grandir.
+Développeuse Full-Stack — je transforme des idées en produits numériques clairs, solides et agréables à utiliser.
 
 **Ce que je fais le mieux**
 
-- Interfaces web modernes (React, Next.js)
-- APIs REST & GraphQL
-- Bases de données & architecture backend
-- Apps desktop (Electron)
-- Perf, accessibilité et sécurité
-- Cloud & infra légère
+- Interfaces modernes avec React & Next.js
+- APIs REST et GraphQL
+- Architecture backend & bases de données
+- Applications desktop (Electron)
+- Performance, accessibilité et sécurité
+- Cloud & infrastructures légères
 
 ---
 
@@ -45,15 +41,15 @@ Mon focus : une UX soignée, un code maintenable, et des architectures prêtes �
   />
 </a>
 
-</div>
-
 ### Xevora
 
 **Digital Solutions & Cloud Infrastructure**
 
-Une plateforme de solutions numériques conçue pour la perf, la fiabilité et l’évolutivité.
+Solutions numériques pensées pour la performance, la fiabilité et l’évolutivité.
 
 [![Visiter le site](https://img.shields.io/badge/Visiter_le_site-DB2777?style=for-the-badge&logo=googlechrome&logoColor=white)](https://xevora.fr)
+
+</div>
 
 ---
 
@@ -63,7 +59,13 @@ Une plateforme de solutions numériques conçue pour la perf, la fiabilité et l
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-181717?style=flat-square&logo=javascript&logoColor=F7DF1E)
 ![TypeScript](https://img.shields.io/badge/TypeScript-181717?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/Python-181717?style=flat-square&logo=python&logoColor=3776AB)
+![Go](https://img.shields.io/badge/Go-181717?style=flat-square&logo=go&logoColor=00ADD8)
+![Rust](https://img.shields.io/badge/Rust-181717?style=flat-square&logo=rust&logoColor=white)
+![C++](https://img.shields.io/badge/C++-181717?style=flat-square&logo=cplusplus&logoColor=00599C)
+![C#](https://img.shields.io/badge/C%23-181717?style=flat-square&logo=csharp&logoColor=512BD4)
 ![PHP](https://img.shields.io/badge/PHP-181717?style=flat-square&logo=php&logoColor=777BB4)
+![SQL](https://img.shields.io/badge/SQL-181717?style=flat-square&logo=postgresql&logoColor=4169E1)
 ![HTML5](https://img.shields.io/badge/HTML5-181717?style=flat-square&logo=html5&logoColor=E34F26)
 ![CSS3](https://img.shields.io/badge/CSS3-181717?style=flat-square&logo=css3&logoColor=1572B6)
 
@@ -94,39 +96,20 @@ Une plateforme de solutions numériques conçue pour la perf, la fiabilité et l
 
 ## GitHub
 
-<p>Un aperçu de mon activité, mes contributions et les technos que j’utilise au quotidien.</p>
-
 <div align="center">
 
-  <a href="https://github.com/sdevfr">
-    <img
-      src="https://github-readme-stats.vercel.app/api?username=sdevfr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=8B949E&icon_color=F472B6&ring_color=DB2777&rank_icon=github"
-      height="165"
-      alt="Stats GitHub"
-    />
-  </a>
+<a href="https://github.com/sdevfr">
+  <img src="https://github-readme-stats.vercel.app/api?username=sdevfr&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=8B949E&icon_color=F472B6&ring_color=DB2777&rank_icon=github" height="165" alt="Stats GitHub" />
+</a>
+<a href="https://github.com/sdevfr?tab=repositories">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdevfr&layout=compact&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=8B949E&langs_count=8" height="165" alt="Langages" />
+</a>
 
-  <a href="https://github.com/sdevfr?tab=repositories">
-    <img
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=sdevfr&layout=compact&hide_border=true&bg_color=0D1117&title_color=F472B6&text_color=8B949E&langs_count=6"
-      height="165"
-      alt="Langages"
-    />
-  </a>
+<br/><br/>
 
-</div>
-
-<br>
-
-<div align="center">
-
-  <a href="https://github.com/sdevfr?tab=overview">
-    <img
-      src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sdevfr&theme=radical"
-      width="95%"
-      alt="Contributions GitHub"
-    />
-  </a>
+<a href="https://github.com/sdevfr?tab=overview">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sdevfr&theme=radical" width="95%" alt="Contributions GitHub" />
+</a>
 
 </div>
 

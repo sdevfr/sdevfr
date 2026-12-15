@@ -16,7 +16,7 @@
 
 ## À propos
 
-Développeuse Full-Stack — je transforme des idées en produits numériques clairs, solides et agréables à utiliser.
+Développeuse Full-Stack je transforme des idées en produits numériques clairs, solides et agréables à utiliser.
 
 **Ce que je fais le mieux**
 
@@ -139,7 +139,7 @@ Ouverte aux collabs, aux échanges tech et aux nouveaux projets.
 
 ---
 
-**Rosea — Développeuse Full-Stack**
+**Rosea Développeuse Full-Stack**
 
 *Je construis des expériences digitales modernes.*
 

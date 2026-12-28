@@ -35,7 +35,7 @@ Développeuse Full-Stack je transforme des idées en produits numériques clairs
 
 <a href="https://xevora.fr">
   <img
-    src="https://cdn.discordapp.com/attachments/1556723373982097472/1567621285054390426/banner.png?ex=6b22e617&is=6b219497&hm=421fcbb969a06d6b0dabcecce4b6dc00672bee8d74f6755bcabf1050003bf440"
+    src="https://i.imgur.com/s8XkCna.png"
     alt="Xevora Banner"
     width="100%"
   />
